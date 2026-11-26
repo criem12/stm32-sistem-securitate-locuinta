@@ -27,3 +27,6 @@ Sistemul funcționează pe baza a 3 stări principale:
 ## Link-uri Utile
 * [Simulare Wokwi *(Adaugă link-ul aici)*]
 
+
+demo
+
